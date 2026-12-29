@@ -3,7 +3,7 @@
 	"name": "@turystack/nestjs-rate-limit",
 	"description": "Distributed rate limiting for NestJS on a DynamoDB table of its own, or on Redis.",
 	"private": false,
-	"version": "2.0.0",
+	"version": "2.0.1",
 	"type": "module",
 	"packageManager": "pnpm@10.12.3",
 	"sideEffects": false,
